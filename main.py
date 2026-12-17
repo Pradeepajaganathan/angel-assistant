@@ -12,4 +12,4 @@ if st.button("Add Plan"):
 st.subheader("Your Daily Plans:")
 for t, p in st.session_state.plans:
     st.write(f"{t} - {p}")
-st.write("Made with Love by Pradeepa - Bhavani")
+st.write("Designed By Deepa")
