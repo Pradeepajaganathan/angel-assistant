@@ -4,7 +4,7 @@ st.write("Hi Pradeepa! I am your best friend! Tell me your plans!")
 if "plans" not in st.session_state:
     st.session_state.plans = []
 plan = st.text_input("What is your plan?")
-time = st.time_input("What time?")
+time = st.time_input("time?")
 if st.button("Add Plan"):
     if plan:
         st.session_state.plans.append((str(time), plan))
